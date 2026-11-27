@@ -6,7 +6,7 @@ Computer Science student at UNESP (Rio Claro, Brazil) and Data Analyst at CBG. I
 
 I work at the [Brazilian Center for Geometry (CBG)](https://www.cbg.ime.unicamp.br/en/cbg-homepage-english/), a Fapesp-funded research center based at Unicamp. My team is part of its Diffusion hub at UNESP Rio Claro.
 
-**VR eye-tracking research.** A Meta Quest Pro and Unity setup that records how students look at math exercises, plus a Python pipeline (pandas, matplotlib) that turns raw gaze data into metrics and a dashboard. The code is coming soon to the project repository.
+**VR eye-tracking research.** A Meta Quest Pro and Unity setup that records how students look at math exercises, plus a Python pipeline (pandas, matplotlib) that turns raw gaze data into metrics and a dashboard. You can check it out clicking [here][https://github.com/botelhogustavo/quest-pro-gaze-analysis]!
 
 ## 🛠️ Tools
 
@@ -21,6 +21,7 @@ I'm looking for an internship in **Data and BI**.
 ## 🎙️ Beyond code
 
 - I edited and mixed audio (Adobe Premiere) for *Torre de Marfim*, a university podcast about computing, research and academia.
+- I'm the bassist and vocalist of an emo band!
 - I'm learning Mandarin (HSK 1).
 
 ## 📫 Contact
